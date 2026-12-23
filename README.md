@@ -40,10 +40,11 @@ From the CI run on 22 December 2026 (Ubuntu 24.04, Icarus Verilog, Verilator, Yo
 | Testbench on `maps/gpio.toml` | 3107 checks pass | 6705 checks pass |
 | Planted bugs (`scripts/mutants.py`) | 10 of 10 caught | 14 of 14 caught |
 | Random maps (`scripts/fuzz.py`) | 25 of 25 pass | 25 of 25 pass |
-| Yosys, timer block, generic cells | 202, 46 of them flip-flops | 203, 46 of them flip-flops |
+| Yosys, timer block, generic cells | 202, 46 of them flip-flops | 202, 46 of them flip-flops |
 
-Cell counts are generic gates, not area on a real chip. The 14 APB bugs are 8 in
-the bus bridge and 6 in the register logic.
+Cell counts are generic gates, not area on a real chip, and they change with the
+Yosys version: these are Yosys 0.33 in CI, and Yosys 0.52 gives 203 for the APB
+timer. The 14 APB bugs are 8 in the bus bridge and 6 in the register logic.
 
 ## The map
 
