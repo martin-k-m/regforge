@@ -1,3 +1,5 @@
+> **Moved.** This project now lives in [mkm-chip/regforge](https://github.com/martin-k-m/mkm-chip/tree/main/regforge). This copy is kept so old links still work.
+
 # regforge
 
 A small register generator. One TOML register map goes in. Out come:
